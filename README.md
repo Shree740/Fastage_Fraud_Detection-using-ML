@@ -28,15 +28,18 @@ The project follows a structured approach:
 
 ## Visualizations
 
-![Transaction Amount Distribution](images/image.png)
+<img width="571" height="455" alt="image-1" src="https://github.com/user-attachments/assets/f7cc5a07-a885-4b7a-a5e0-9a25b1260b24" />
+
 
 _Figure 1: Distribution of transaction amounts highlighting differences between fraudulent and legitimate transactions._
 
-![Fraud Frequency by different categories](images/image-2.png)
+<img width="1014" height="855" alt="image-2" src="https://github.com/user-attachments/assets/ead1b7dc-2a10-4b06-83a0-0b01ebd17bf3" />
+
 
 _Figure 2: Frequency of fraudulent transactions across different Features_
 
-![Comparison of Accuracy Score of all models](images/image-3.png)
+<img width="855" height="556" alt="image-3" src="https://github.com/user-attachments/assets/b6b39869-da54-4f18-9cc4-3952bf031985" />
+
 
 _Figure 3: Confusion matrix illustrating the performance of the selected model in classifying transactions._
 
